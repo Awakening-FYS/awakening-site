@@ -8,7 +8,8 @@ import { Textarea } from "@/components/ui/textarea"
 
 export default function Home() {
   return (
-    <div className="min-h-screen flex flex-col">
+    <div className="min-h-screen flex flex-col bg-gradient-to-b from-green-200 via-blue-200 to-yellow-100">
+    {/* </div><div className="min-h-screen flex flex-col"> */}
       {/* Header */}
       <header className="px-6 py-4 border-b">
         <div className="max-w-6xl mx-auto flex justify-between items-center">
